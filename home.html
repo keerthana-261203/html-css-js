@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+
+<!--Nav bar 1-->
+    <nav class="bg-white h-16 flex items-center justify-between p-2">
+
+        <div class="flex items-center gap-6 text-lg px-40">  <!--1st half-->
+           <img src="temp\logo.png" class="h-16 w-22">
+           <a href="">Home</a>
+           <a href="">Recipes</a>
+           <a href="">Blog</a>
+        </div>
+
+        <div class="flex items-center pr-48 gap-4">      <!--2nd half-->
+            <img src="https://d2kim6t432ktgz.cloudfront.net/1763190806/static/media/search.4d249f68.svg">
+            <button class="bg-[rgb(241,87,35)] text-white px-4 py-1 text-lg rounded-sm">Sign In</button>
+        </div>
+    </nav>
+
+
+<!--Banner content-->
+    <div class="w-full h-1/2 bg-white">
+    <img src="temp\img1.png" class="w-full">
+    </div> 
+
+
+<!--Nav bar 2-->
+    <nav class="bg-[#263238] h-16 pr-8">
+        <div class="w-full h-full flex items-center justify-between  text-white font-bold">
+        <h3 class="text-xl px-8">Try our new Sambar Masala</h3>
+        <button class="px-2 py-1 border border-white">Shop now →</button>
+        </div>
+    </nav>
+
+<!--Grid Box-->
+<div class="bg-white flex flex-col text-lg mt-4 px-32">
+
+    <div class="flex justify-between p-6 font-bold">  <!--Text-->
+    <h3>Instagram Reels Exclusives</h3>
+    <a href="" class="apperance-none text-blue-500">View All</a>
+    </div>
+
+    <!--Infinite scroll-->
+     <div class="grid grid-flow-col auto-cols-[14rem] gap-4 overflow-x-auto py-4">
+
+          <!--1-->
+          <div class="flex flex-col items-center">
+             <img src="https://cookdassets.imgix.net/dogeev23z22r2rjg6ep40igikk5l?w=250&auto=format%2Ccompress" class="h-48 w-full rounded">
+             <span class="mt-2 text-black font-semibold text-center">Street Style Masala Sundal</span>
+             <span class="text-gray-500 text-sm text-center">Total time: 35 Mins</span>
+          </div>
+       
+          <!--2-->
+          <div class="flex flex-col items-center">
+             <img src="https://cookdassets.imgix.net/85nvvpjcizrt0m5qd35gqqe06k8l?w=250&auto=format%2Ccompress" class="h-48 w-full rounded">
+             <span class="mt-2 text-black font-semibold text-center">Bombay Ice Halwa</span>
+             <span class="text-gray-500 text-sm text-center">Total time: 16 Mins</span>
+          </div>
+
+          <!--3-->
+          <div class="flex flex-col items-center">
+             <img src="https://cookdassets.imgix.net/xlgd7i2s5tpmtw07x4ofr7rcykdt?w=250&auto=format%2Ccompress" class="h-48 w-full rounded">
+             <span class="mt-2 text-black font-semibold text-center">Coconut Ice-cream</span>
+             <span class="text-gray-500 text-sm text-center">Total time: 15 Mins</span>
+          </div>
+
+          <!--4-->
+          <div class="flex flex-col items-center">
+             <img src="https://cookdassets.imgix.net/5wwab7cjlxg7mosianjrv62x4zjj?w=250&auto=format%2Ccompress" class="h-48 w-full rounded">
+             <span class="mt-2 text-black font-semibold text-center">Mysore Pak Toast</span>
+             <span class="text-gray-500 text-sm text-center">Total time: 30 Mins</span>
+          </div>
+
+          <!--5-->
+          <div class="flex flex-col items-center">
+             <img src="https://cookdassets.imgix.net/igopk8wd6vxs2m8hq8bhpm8iczhv?w=250&auto=format%2Ccompress" class="h-48 w-full rounded">
+             <span class="mt-2 text-black font-semibold text-center">Coconut Milk Rasam</span>
+             <span class="text-gray-500 text-sm text-center">Total time: 25 Mins</span>
+          </div>
+
+          <!--6-->
+          <div class="flex flex-col items-center">
+             <img src="https://cookdassets.imgix.net/imd0cek4ffqh9i7qe6x5mdjbudun?w=250&auto=format%2Ccompress" class="h-48 w-full rounded">
+             <span class="mt-2 text-black font-semibold text-center">Healthy Base Gravy</span>
+             <span class="text-gray-500 text-sm text-center">Total time: 45 Mins</span>
+          </div>
+
+          <!--7-->
+          <div class="flex flex-col items-center">
+             <img src="https://cookdassets.imgix.net/osk6av6kc446rbepiganh8e6b7ua?w=250&auto=format%2Ccompress" class="h-48 w-full rounded">
+             <span class="mt-2 text-black font-semibold text-center">Filter Coffee - for babies</span>
+             <span class="text-gray-500 text-sm text-center">Total time: 25 Mins</span>
+          </div>
+
+          <!--8-->
+          <div class="flex flex-col items-center">
+             <img src="https://cookdassets.imgix.net/u136prj1bd948jjddfdjqpurdo22?w=250&auto=format%2Ccompress" class="h-48 w-full rounded">
+             <span class="mt-2 text-black font-semibold text-center">Coconut Prawn Fry</span>
+             <span class="text-gray-500 text-sm text-center">Total time: 25 Mins</span>
+          </div>
+
+      </div>
+</div>  
+
+<div class="flex justify-center px-32 mt-16">
+   <div class="w-full max-w-5xl aspect-video bg-gray-100 rounded-lg overflow-hidden shadow-md">
+    <iframe 
+      src="https://www.youtube.com/embed/5vLepMMbD0Y?autoplay=1&mute=1&loop=1&playlist=5vLepMMbD0Y&rel=0&modestbranding=1"
+      title="YouTube video" 
+      frameborder="0" 
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+      allowfullscreen
+      class="w-full h-full">
+    </iframe>
+  </div>
+</div>
+
+</body>
+</html>
